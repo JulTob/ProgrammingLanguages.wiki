@@ -3,56 +3,6 @@
 
 ## Table of Contents
 
-- [Compiled, Interpreted, or JIT-compiled](#compiled-interpreted-or-jit-compiled)
-- [High or Low Level](#high-or-low-level)
-- [Type System](#type-system)
-  - [Type Strength: Strong or Weak](#type-strength-strong-or-weak)
-  - [Type Expression: Manifest or Inferred](#type-expression-manifest-or-inferred)
-  - [Type Checking: Static or Dynamic](#type-checking-static-or-dynamic)
-  - [Type Safety: Safe or Unsafe](#type-safety-safe-or-unsafe)
-- [Supported Paradigms](#supported-paradigms)
-  - [Declarative](#declarative)
-  - [Functional](#functional)
-  - [Generic](#generic)
-  - [Imperative](#imperative)
-  - [Structured](#structured)
-  - [Procedural](#procedural)
-  - [Object-Oriented](#object-oriented)
-- [Standardization](#standardization)
-- [Imperative Paradigms](#imperative-paradigms)
-  - [Procedural Programming Traditional](#procedural-programming-traditional)
-  - [Object-Oriented Programming](#object-oriented-programming)
-    - [Data Abstraction](#data-abstraction)
-    - [Data Encapsulation](#data-encapsulation)
-    - [Inheritance](#inheritance)
-    - [Polymorphism](#polymorphism)
-    - [Class](#class)
-    - [Objects](#objects)
-    - [Methods](#methods)
-    - [Instances](#instances)
-    - [Advantages](#advantages)
-    - [Languages Differences](#languages-differences)
-- [Layered and Modular Programming](#layered-and-modular-programming)
-- [Declarative Paradigms](#declarative-paradigms)
-  - [Functional](#functional-1)
-  - [Logic](#logic)
-  - [Mathematical](#mathematical)
-- [Notation](#notation)
-  - [Prefix](#prefix)
-  - [Postfix](#postfix)
-  - [Connectors](#connectors)
-  - [Parenthesis Pyramid](#parenthesis-pyramid)
-  - [Polish](#polish)
-  - [Reverse Polish](#reverse-polish)
-- [Value Attachment](#value-attachment)
-  - [Define](#define)
-  - [Assign](#assign)
-- [Typification](#typification)
-  - [Strong Types](#strong-types)
-  - [Weak Types](#weak-types)
-
----
-
 # Compiled, Interpreted, or JIT-compiled
 
 **Compiled languages** are translated to the target machine's native language by a program called a compiler. This can result in very fast code, especially if the compiler is effective at optimizing, however the resulting code may not port well across operating systems and the compilation process may take a while.  
@@ -294,15 +244,4 @@ Variable comes last.
 
 ---
 
-# Typification
-
-Types define valid values of variables.
-
-## Strong Types
-
-Types don’t mix implicitly.
-
-## Weak Types
-
-Types can be mixed or coerced.
 
