@@ -178,47 +178,6 @@ Result = solution to an optimization problem.
 
 ---
 
-# Notation
-
-Different grammar/notation styles in languages:
-
-## Prefix
-
-```text
-Σ 2 4 12 29   →   Add(2,4,12,29) → 2+4+12+29
-````
-
-## Postfix
-
-```text
-3 !   →   Factorial(3) → 3·2·1
-```
-
-## Connectors
-
-```text
-3 + 5   →   Add(3,5)
-```
-
-## Parenthesis Pyramid
-
-```text
-((3 + 5) / (2 * (1+3)))   →   order defined by nesting
-```
-
-## Polish
-
-```text
-/ + 3 5 * 2 + 3 1
-```
-
-## Reverse Polish
-
-```text
-1 3 + 2 * 3 5 + /
-```
-
----
 
 
 
