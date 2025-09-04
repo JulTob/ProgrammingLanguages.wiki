@@ -1,6 +1,4 @@
-## Programming Styles
 
-## Programming Styles
 
 # 
 
