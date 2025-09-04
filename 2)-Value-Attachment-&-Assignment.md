@@ -4,7 +4,7 @@ How variables get values. How to make Variables hold a value.
 
 ## Define
 
-Variable comes first. The variable asking for value is first, to the left.
+Variable comes first. The variable asking for value is first, to the left. 
 
 ```text
 x := 3 + 2
