@@ -220,28 +220,6 @@ Different grammar/notation styles in languages:
 
 ---
 
-# Value Attachment
 
-How variables get values.
-
-## Define
-
-Variable comes first.
-
-```text
-x := 3 + 2
-x = 3 + 2
-```
-
-## Assign
-
-Variable comes last.
-
-```text
-3 + 2 => x
-3 + 2 = x
-```
-
----
 
 
